@@ -2,11 +2,11 @@
    AzButton, AzTextField, AzChoiceChip and the exercise screen. */
 :root { --bg: #F3F8F6; --surface: #FFFFFF; --fill: #E7EFEC; --text: #0B2F33; --muted: #4A6468; --line: #D3E1DD; --line-strong: #6F8B87; --brand: #0B6B63; --action: #0B6B63; --action-text: #0B6B63; --on-action: #FFFFFF; --action-soft: #E1F0EC; --error: #B3261E; --error-soft: #FBE7E4; --success: #1B7A45; --success-soft: #E0F3E7; --shadow: .04; }
 @media (prefers-color-scheme: dark) { :root { --bg: #0E1517; --surface: #161F21; --fill: #1F2A2C; --text: #E8EFEE; --muted: #9BAAA8; --line: #263133; --line-strong: #66797A; --brand: #7CCBBE; --action: #1F7A70; --action-text: #7CCBBE; --on-action: #FFFFFF; --action-soft: #17302F; --error: #F28B82; --error-soft: #321C1B; --success: #6FC48F; --success-soft: #1A2D22; --shadow: .3; } }
-@font-face { font-family: "AzEasier Inter"; src: url("../fonts/inter.woff") format("woff"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "AzEasier Nunito"; src: url("../fonts/nunito.woff") format("woff"); font-weight: 400 900; font-display: swap; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; color-scheme: light dark; }
 body { margin: 0; min-height: 100dvh; background: var(--bg); color: var(--text);
-  font: 17px/1.35 "AzEasier Inter", -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  font: 17px/1.35 "AzEasier Nunito", -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
 .top { max-width: 640px; margin: 0 auto; padding: 16px 16px 4px; display: flex; align-items: center; gap: 10px; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--brand); font-weight: 700; font-size: 20px;
   letter-spacing: -.01em; text-decoration: none; }
