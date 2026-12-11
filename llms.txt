@@ -20,7 +20,8 @@
 - [Account and data deletion](https://azeasier.finalingua.com/en/data-deletion.html)
 
 ## Partners
-- AzSA (Azerbaijani Student Association, Erasmus University Rotterdam), https://azsaeur.com/: the association gathers Azerbaijani students at Erasmus University Rotterdam; AzEasier provides the Azerbaijani lessons. Section on the home page: https://azeasier.finalingua.com/en/#partners (also https://azeasier.finalingua.com/fr/#partners, https://azeasier.finalingua.com/#partners, https://azeasier.finalingua.com/tr/#partners, https://azeasier.finalingua.com/az/#partners).
+- AzSA (Azerbaijani Student Association, Erasmus University Rotterdam), https://azsaeur.com/: the association gathers Azerbaijani students at Erasmus University Rotterdam; AzEasier provides the Azerbaijani lessons.
+- Partners page: [English](https://azeasier.finalingua.com/en/partners.html), [French](https://azeasier.finalingua.com/fr/partners.html), [Russian](https://azeasier.finalingua.com/partners.html), [Turkish](https://azeasier.finalingua.com/tr/partners.html), [Azerbaijani](https://azeasier.finalingua.com/az/partners.html)
 
 ## Facts a reader may rely on
 - Size: a quick path of 72 lessons (about 9 hours) or the full course of over 1,300 lessons from A1 to C1; progress is shared and the learner can switch at any time.
