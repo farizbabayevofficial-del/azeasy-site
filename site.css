@@ -291,3 +291,9 @@ footer.with-contact { display:grid; grid-template-columns:minmax(0, 1fr) auto; a
 .footer-contact { text-align:right; font-size:.85rem; }
 .footer-contact h2 { margin:6px 0 4px; font-family:"AzEasier Nunito", sans-serif; font-size:.9rem; color:#52686b; }
 @media (max-width:650px) { footer.with-contact { grid-template-columns:1fr; gap:18px; } .footer-contact { text-align:right; } }
+/* Partner section on the home pages */
+.partners { display:grid; grid-template-columns:minmax(150px,240px) 1fr; gap:36px; align-items:center; padding:34px 0; border-block:1px solid var(--line); }
+.partners img { width:100%; height:auto; }
+.partners h2 { margin:0 0 8px; font-size:clamp(26px,3vw,34px); line-height:1.15; color:var(--ink); }
+.partners p { margin:0 0 10px; max-width:52ch; }
+@media (max-width:600px) { .partners { grid-template-columns:1fr; gap:20px; } .partners img { max-width:200px; } }

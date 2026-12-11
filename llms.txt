@@ -6,6 +6,8 @@
 - [Russian home page](https://azeasier.finalingua.com/): the app for Russian speakers who want to learn Azerbaijani
 - [English home page](https://azeasier.finalingua.com/en/): learn Azerbaijani for beginners
 - [French home page](https://azeasier.finalingua.com/fr/): apprendre l'azéri
+- [Turkish home page](https://azeasier.finalingua.com/tr/): Azerice öğrenmek
+- [Azerbaijani home page](https://azeasier.finalingua.com/az/): for schools, universities and organisations
 - [Learn Azerbaijani for beginners](https://azeasier.finalingua.com/en/learn-azerbaijani-for-beginners.html): where to start
 - [Azerbaijani alphabet](https://azeasier.finalingua.com/en/azerbaijani-alphabet.html): 32 letters with pronunciation
 - [Basic Azerbaijani phrases](https://azeasier.finalingua.com/en/basic-azerbaijani-phrases.html): phrases and numbers 1 to 1000
@@ -16,6 +18,9 @@
 - [Privacy policy](https://azeasier.finalingua.com/en/privacy.html): what data is processed and how to delete it
 - [Terms of use](https://azeasier.finalingua.com/en/terms.html)
 - [Account and data deletion](https://azeasier.finalingua.com/en/data-deletion.html)
+
+## Partners
+- AzSA (Azerbaijani Student Association, Erasmus University Rotterdam), https://azsaeur.com/: the association gathers Azerbaijani students at Erasmus University Rotterdam; AzEasier provides the Azerbaijani lessons. Section on the home page: https://azeasier.finalingua.com/en/#partners (also https://azeasier.finalingua.com/fr/#partners, https://azeasier.finalingua.com/#partners, https://azeasier.finalingua.com/tr/#partners, https://azeasier.finalingua.com/az/#partners).
 
 ## Facts a reader may rely on
 - Size: a quick path of 72 lessons (about 9 hours) or the full course of over 1,300 lessons from A1 to C1; progress is shared and the learner can switch at any time.
